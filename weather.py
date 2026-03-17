@@ -11,7 +11,7 @@ def get_weather(city):
     data = response.json()
 
     if data["cod"] != 200:
-        print(data)
+        print("City not found")
         return
 
     city_name = data["name"]
